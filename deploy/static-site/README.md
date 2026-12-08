@@ -67,7 +67,7 @@ GitHub 응답은 HTTP 200 안내(알 수 없는 경로는 404 안내)이며 서�
 self-hosted runner를 등록하지 않는다. Hub의 기존 `[self-hosted, linux-vm]` runner가 mac-ci의 기존
 admission/slot과 호스트 전환을 거쳐 실행하며, 진행 중인 native 배포를 중단하지 않는다.
 
-키 원본은 mac-dev의 `HJM-Credentials/apps/diairy/ovh/ovh_airy_ed25519`였다. 2026-12-08 지문 대조에서 이 키가 사이트를 서비스하는 통합 서버 `15.235.193.11`의 어느 계정에도 등록돼 있지 않아 `HJM-Credentials/retired/apps/diairy/ovh/`로 옮겼다. 게시 경로의 현재 키는 미확인이다. 파일 MANIFEST의 `hosts`는
+키 원본은 mac-dev의 `HJM-Credentials/apps/diairy/ovh/ovh_airy_ed25519`였다. 2026-12-08 지문 대조에서 이 키가 사이트를 서비스하는 통합 서버 `15.235.193.11`의 어느 계정에도 등록돼 있지 않아 `HJM-Credentials/retired/apps/diairy/ovh/`로 옮겼다. 같은 날 secret을 통합 서버 `ubuntu` 관리자 키 `HJM-Credentials/servers/ovh-sg-vps-ed46dc51/ubuntu/admin_ed25519`로 교체하고 Hub 게시 대상을 `ubuntu@15.235.193.11`로 바꿨다(Hub 48a07d7, 실행 47967350424 성공). 파일 MANIFEST의 `hosts`는
 `mac-dev`로 유지하고 소비자에 Hub의 `portfolio-site` 환경 secret을 등록한다. mac-dev에서 다음 두 secret을
 파일/stdin으로 직접 등록하며 값은 출력하지 않는다. operator 홈이나 LLM을 거쳐 전달하지 않는다.
 
