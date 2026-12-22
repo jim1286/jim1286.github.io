@@ -5,26 +5,26 @@
   },
   "unairplane": {
     "source": "apps/unairplane/apps/mobile/assets/release-hub/icon.ios-opaque.png",
-    "sha256": "5dd781ce5cd4d238ca2393a0437b50e9b70a12d422883b8dc84dd89f004d8095"
+    "sha256": "870e8f7f2f7821420761ad9c09bd6c969b995fe4880d9d100f12ff2e89b40111"
   },
   "choose-window": {
     "source": "apps/choose-window/apps/mobile/assets/icon.png",
-    "sha256": "6f90432fb8db2ef2ed5f74ad459268b074868839c92b89c7ec484c9f3e0afc11"
+    "sha256": "56f187b04476f2aebb8bac9cc43e1931bc13b4a769180610a6cacc3e6466c951"
   },
   "yajalal": {
     "source": "apps/yajalal/apps/mobile/assets/brand/today-baseball-icon.png",
-    "sha256": "8141d32df4af4b4011446dbad3d77133fdbf54addef1c3a9b51840ddad3d36a7"
+    "sha256": "595b7d76f9b3f7c3db752b60a0d893b090a67288493e50b067078955c2d6c41b"
   },
   "diairy": {
-    "source": "apps/diairy/packages/assets/brand/generated/v5/icon-1024.png",
-    "sha256": "1ac4534c144a871334e1c35caf1e49eb7e16011f223949d895064ddd069bade6"
+    "source": "apps/diairy/packages/assets/brand/generated/v6/icon-1024.png",
+    "sha256": "0f127b896e2b0c2323c21c66febff98fa74d96e5bfa435900948d34a02f0e465"
   },
   "spint": {
     "source": "apps/spint/apps/mobile/assets/release-hub/icon.ios-opaque.png",
-    "sha256": "2584f0e78f68b796f96aa5c6d3379883ffbe3ec555106da8d26407fd550f3378"
+    "sha256": "a619586207a76ddcabf4e8506f4fa5ef8ff7b12a7b6a037b3f700c4ea9853782"
   },
   "utilverse": {
     "source": "apps/utilverse/apps/mobile/assets/images/icon.png",
-    "sha256": "02a759bdb5b31606b99ba3b46c16f7a46ef556478b343849ebd77edcd84da6fe"
+    "sha256": "d08cb0b3765fbcfd1ebf52e88ddcb3922b6aab77c6e9c69477e134ce817dd58c"
   }
 }
