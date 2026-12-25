@@ -126,3 +126,12 @@ frozen 설치, typecheck, static artifact 관련 테스트, Vite production buil
 Vitest 5의 Vite 필수 peer를 실제 검사 소비처에 devDependency로 선언한다. Node 타입은 지원 Node 계열에 맞추고 native 라이브러리는 Expo SDK의 조합을 우선한다. TypeScript compiler API 소비와 SDK peer 검토 없이 TypeScript 7을 강제하지 않는다. 기존 앱 버전·배포·스토어 제출 상태는 이 작업에서 올리지 않는다.
 
 검증 결과·설치 가능한 버전 선택 근거·미완료 항목은 [중앙 업데이트 기록](https://github.com/jim1286/app-portfolio/blob/main/docs/design/LIBRARY_UPDATE_2026-10-19.md)에 구분한다. 현재 기록은 로컬 작업이며 해당 중앙 Git URL의 원격 게시를 뜻하지 않는다.
+
+## 2026-12-25 라이브러리 업데이트
+
+사용자의 "앱등 라이브러리도 다 업데이트 해줘" 지시에 따라 같은 메이저 안에서 올렸다. HJM과 사이트 버전은 그대로다.
+
+- vite 8.3.4 → 8.4.5, @vitejs/plugin-react 6.1.2 → 6.4.0, typescript 7.0.2 → 7.1.2, @types/react 19.3.0 → 19.3.4
+- vite 8.4.6은 설치 시점에 게시 하루가 지나지 않아 pnpm 출시 대기에 걸렸다. 예외를 넣지 않고 8.4.5를 썼다.
+- 확인: frozen lockfile 설치, i18n·정책 snapshot 검사, Vite production build, 미리보기 첫 화면(데스크탑·모바일 폭). 미실행: 타입 검사, 코드 시험, 게시. EV-021의 runtime 증거는 Vite 8.3.4 기준이라 8.4.5를 증명하지 않는다.
+- Vite 8.4는 다음 메이저에서 설정을 Node가 직접 읽게 바뀐다고 알린다. `vite.config.ts`가 `./src/i18n/ko`를 확장자 없이 가져오는 것이 대상이며, 지금은 경고뿐이다.
