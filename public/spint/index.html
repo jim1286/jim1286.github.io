@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- A plain page of its own, outside the React site: people (and the reviewers of the sign-in providers) must be able to read what
+     Spint is without an account and without the portfolio around it. The words follow the store listing in App Release Hub, the
+     pictures are screens of app 1.7.0 with example data. -->
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스핀트 Spint | 지금 있는 자리에 꽃 한 송이</title>
+<meta name="description" content="산책과 여행에서 만난 자리에 꽃 한 송이와 짧은 글을 남기고, 세계 곳곳에 핀 이야기를 읽는 앱입니다.">
+<link rel="canonical" href="https://jmstudioapps.com/spint/">
+<meta property="og:title" content="스핀트 Spint">
+<meta property="og:description" content="지금 있는 자리에 꽃 한 송이와 짧은 글을 남겨요.">
+<meta property="og:url" content="https://jmstudioapps.com/spint/">
+<meta property="og:image" content="https://jmstudioapps.com/apps/spint.png">
+<link rel="icon" href="/apps/spint.png">
+<style>
+:root{color-scheme:light;--ink:#1c2430;--soft:#56616f;--line:#dbe3dd;--green:#0b7a43}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all}
+main,footer{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--green)}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.25;margin:20px 0 12px}
+h2{font-size:24px;line-height:1.35;margin:0 0 8px}
+p{margin:0 0 12px}
+img{display:block;max-width:100%;height:auto}
+.top{padding:56px 0 48px}
+.top img{border:1px solid var(--line);border-radius:20px}
+.top p{color:var(--soft);max-width:36em}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stores a{padding:12px 20px;border-radius:12px;background:var(--green);color:#fff;font-weight:600;text-decoration:none}
+.part{display:grid;grid-template-columns:1fr 280px;gap:56px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
+.part:nth-of-type(odd){grid-template-columns:280px 1fr}
+.part:nth-of-type(odd) img{order:-1}
+.part img{border:1px solid var(--line);border-radius:28px}
+.facts{padding:48px 0;border-top:1px solid var(--line)}
+.facts ul{margin:0;padding-left:1.2em}
+.facts li{margin:8px 0}
+footer{padding-top:28px;padding-bottom:48px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer a{margin-right:18px}
+@media(max-width:720px){.part,.part:nth-of-type(odd){grid-template-columns:1fr;gap:24px}.part img,.part:nth-of-type(odd) img{order:1;width:min(280px,100%);margin:0 auto}}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+<img src="/apps/spint.png" width="80" height="80" alt="">
+<h1>지금 있는 자리에<br>꽃 한 송이</h1>
+<p>스핀트는 산책과 여행에서 만난 자리에 짧은 이야기를 남기고, 세계 곳곳에 핀 이야기를 읽는 작은 방명록입니다.</p>
+<div class="stores">
+<a href="https://apps.apple.com/kr/app/id6816477162">App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.jmstudioapps.spint">Google Play</a>
+</div>
+</header>
+<section class="part">
+<div><h2>꽃밭</h2><p>지금 꽃이 많이 핀 자리를 모아 봐요. 하루, 일주일, 한 달, 일 년으로 나눠 볼 수 있어요.</p></div>
+<img src="/spint/meadow.webp" width="660" height="1435" alt="꽃이 많이 핀 자리를 보여 주는 꽃밭 화면">
+</section>
+<section class="part">
+<div><h2>자리에 핀 이야기</h2><p>자리를 열면 사람들이 남긴 꽃과 글이 보여요. 마음에 닿은 꽃에는 꽃잎을 보내거나 답글을 달 수 있어요.</p></div>
+<img src="/spint/place.webp" width="660" height="1435" alt="한 자리에 남겨진 꽃과 글 목록 화면">
+</section>
+<section class="part">
+<div><h2>꽃 남기기</h2><p>꽃잎 색과 모양을 고르면 꽃이 피어요. 원하면 80자까지의 한마디와 사진 한 장을 함께 남겨요. 꽃은 직접 간 자리에만 남길 수 있어요.</p></div>
+<img src="/spint/flower.webp" width="660" height="1435" alt="꽃에 한마디를 덧붙이는 화면">
+</section>
+<section class="part">
+<div><h2>탐험</h2><p>내 주변에 핀 꽃밭을 찾거나, 도시를 골라 다른 곳을 둘러봐요. 다른 언어로 쓴 글은 번역해서 읽을 수 있어요.</p></div>
+<img src="/spint/explore.webp" width="660" height="1435" alt="도시별 꽃밭을 둘러보는 탐험 화면">
+</section>
+<section class="part">
+<div><h2>내 정원</h2><p>내가 남긴 꽃과 모은 꽃잎 색을 한곳에서 다시 봐요.</p></div>
+<img src="/spint/garden.webp" width="660" height="1435" alt="내가 남긴 꽃을 모아 보는 내 정원 화면">
+</section>
+<section class="facts">
+<h2>이용 안내</h2>
+<ul>
+<li>둘러보기는 로그인 없이 할 수 있어요. 꽃을 남기거나 답글을 달 때 로그인해요.</li>
+<li>만 14세 이상이면 가입할 수 있어요. 내 꽃 옆에는 직접 정한 닉네임이 보여요.</li>
+<li>정확한 좌표는 저장하지 않아요. 꽃에는 약 70m 크기의 칸 번호만 남아요.</li>
+<li>내가 남긴 꽃은 언제든 내릴 수 있고, 불편한 글은 신고하고 작성자를 차단할 수 있어요.</li>
+<li>무료이고 광고와 앱 안 결제가 없어요.</li>
+</ul>
+</section>
+</main>
+<footer>
+<a href="https://api.spint.jmstudioapps.com/legal/terms">이용약관</a>
+<a href="https://api.spint.jmstudioapps.com/legal/privacy">개인정보 처리방침</a>
+<a href="https://api.spint.jmstudioapps.com/legal/account-deletion">계정 삭제</a>
+<a href="https://api.spint.jmstudioapps.com/legal/">문의</a>
+<p>JM Studio</p>
+</footer>
+</body>
+</html>

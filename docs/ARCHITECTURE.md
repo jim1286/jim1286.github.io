@@ -28,6 +28,12 @@ Hub와 site는 독립 저장소다. `HUB_CONFIG_DIR`로 다른 checkout 위치�
 source synchronization은 공개 origin·path template·앱 ID와 게시 소유권·정확한 공개 정책 URL만 복사한다. snapshot digest는
 projection 무결성 비교에 사용하며 외부 승인·진위 보증은 아니다.
 
+## 제품 소개 페이지
+
+`public/spint/`는 React 화면 밖의 정적 페이지다(2026-12-26). 네이버 로그인 검수는 로그인 없이 볼 수 있는 서비스 화면을 요구하고, 번뚝은 그것이
+없어 반려됐다. 글은 App Release Hub의 스핀트 스토어 설명, 사진은 앱 1.7.0 화면에서 왔다. 비로그인 둘러보기가 들어간 1.7.0이 공개되기 전에는
+게시하지 않는다. 이런 주소를 더할 때는 `scripts/static-site-artifact.mjs`의 no-cache 주소에도 넣는다. 빠지면 게시 전 확인이 멈춘다.
+
 ## 문구·전략 도식
 
 2026-10-08 공유 i18n 작업을 통합해 `src/i18n/ko.ts`를 표시 문구의 원천으로 유지한다.
