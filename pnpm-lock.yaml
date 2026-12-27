@@ -12,11 +12,11 @@ importers:
         specifier: ^6.3.4
         version: 6.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@hjmds/design-contracts':
-        specifier: 2.9.0
-        version: 2.9.0
+        specifier: 2.10.1
+        version: 2.10.1
       '@hjmds/react':
-        specifier: 2.9.0
-        version: 2.9.0(@hjmds/design-contracts@2.9.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 2.10.1
+        version: 2.10.1(@hjmds/design-contracts@2.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -221,24 +221,24 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@hjmds/design-contracts@2.9.0':
-    resolution: {integrity: sha512-3e4IwNU1hixMrIFrNAnYwLJLd9gmcWjKt0Fd0y1c5HcJkLmDZ7VaNPaidzwOZaywuf9SY+I2o54eddyT/tmgVw==}
+  '@hjmds/design-contracts@2.10.1':
+    resolution: {integrity: sha512-F5oXs/cP8aL9+vKPLXbglje7dtPwAPyPz8RbaZerkhuakLFBeP81yvGoeok14mxv/oRqK6daxFME0X/WKMxAMQ==}
     engines: {node: '>=20'}
 
-  '@hjmds/react@2.9.0':
-    resolution: {integrity: sha512-AJZc6Hjx1/OxGLdLmzu7ahxz8KTOitWDMuGg+DNRwere/QD69tzsIQuLV/4E1+aiVgj9cg5U8n6JEgcWZLTetw==}
+  '@hjmds/react@2.10.1':
+    resolution: {integrity: sha512-1N+3Af1ypJQKwltgpah0METJpc//yNDeKkl0pWRmS1Drwpb0qFzl8GgAvrOYdi/6nBPivreNE4PHriMETO9dGw==}
     peerDependencies:
       '@blobatar/react': 2.7.0
-      '@dnd-kit/dom': 0.5.0
-      '@dnd-kit/react': 0.5.0
-      '@hjmds/design-contracts': '>=2.9.0 <2.10.0'
+      '@dnd-kit/dom': ~0.5.0
+      '@dnd-kit/react': ~0.5.0
+      '@hjmds/design-contracts': '>=2.10.0 <2.11.0'
       '@number-flow/react': 0.6.2
       blobatar: 2.7.0
       bloom-menu: 0.1.0
       canvas-confetti: 1.9.4
       embla-carousel-react: 8.6.0
-      framer-motion: 13.4.4
-      lucide-react: 1.49.0
+      framer-motion: ^13.4.4 || ^14.0.0
+      lucide-react: ^1.49.0
       qrcode-generator: 2.0.4
       react: '>=19.0.0'
       react-dom: '>=19.0.0'
@@ -750,8 +750,8 @@ packages:
     resolution: {integrity: sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g==}
     engines: {node: '>=8'}
 
-  lucide@1.49.0:
-    resolution: {integrity: sha512-Dyl20SJao+7GUAYqa1Wz/x5wiIYzVRlDXwtFDvf44HULQObsb8YjXE81YGv24WMFQQYLqlxHu86ikEAqG4Mbww==}
+  lucide@1.96.0:
+    resolution: {integrity: sha512-ghqF7plsmPz9v5I7i6bk26/y+wuv79yc6k0/0ZVj8rk+GcKYEvRbmXFHKzg9323yULu1BUudS5wBtZVJJ5yfQQ==}
 
   make-dir@3.1.0:
     resolution: {integrity: sha512-g3FeP20LNwhALb/6Cz6Dd4F2ngze0jz7tbzrD2wAV+o9FeNHe4rL+yK2md0J/fiSf1sa1ADhXqi5+oVwOM/eGw==}
@@ -1027,12 +1027,12 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hjmds/design-contracts@2.9.0': {}
+  '@hjmds/design-contracts@2.10.1': {}
 
-  '@hjmds/react@2.9.0(@hjmds/design-contracts@2.9.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@hjmds/react@2.10.1(@hjmds/design-contracts@2.10.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@hjmds/design-contracts': 2.9.0
-      lucide: 1.49.0
+      '@hjmds/design-contracts': 2.10.1
+      lucide: 1.96.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -1387,7 +1387,7 @@ snapshots:
     dependencies:
       p-locate: 4.1.0
 
-  lucide@1.49.0: {}
+  lucide@1.96.0: {}
 
   make-dir@3.1.0:
     dependencies:
