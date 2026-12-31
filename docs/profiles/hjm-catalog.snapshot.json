@@ -1,12 +1,12 @@
 {
-  "$id": "hjm.catalog-snapshot/2.10.3",
-  "designSystemVersion": "2.10.3",
+  "$id": "hjm.catalog-snapshot/2.11.0",
+  "designSystemVersion": "2.11.0",
   "source": {
     "repository": "https://github.com/jim1286/hjm-design-system.git",
-    "tag": "v2.10.3",
-    "commit": "42f92c254fff9dde3f16500a0076fc074dd36bac",
+    "tag": "v2.11.0",
+    "commit": "c0728e9c4815dc6678d4f653e0009a7334637857",
     "sourcePath": "packages/design-contracts/dist/catalog.js",
-    "contentSha256": "54a51b2ae89307415be5ff2db10dc424009bbf638b8511dbfb7d3dbf2d510080"
+    "contentSha256": "60b14e07bf083fc0c763129ea971909bf117124667c317486e8930bd769c54c4"
   },
   "components": [
     {
@@ -124,7 +124,8 @@
       "status": "stable",
       "name": "Calendar",
       "companions": [
-        "CalendarFoldHeader"
+        "CalendarFoldHeader",
+        "MultiDateCalendar"
       ]
     },
     {
