@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "version": "2.11.1",
+  "version": "2.11.2",
   "packages": {
     "@hjmds/design-contracts": {
-      "version": "2.11.1",
-      "metadataUrl": "https://registry.npmjs.org/%40hjmds%2Fdesign-contracts/2.11.1",
-      "tarballUrl": "https://registry.npmjs.org/@hjmds/design-contracts/-/design-contracts-2.11.1.tgz",
-      "integrity": "sha512-ogY4+PiREbsKV3kgPZpn6i3vv2gPNje5Dzzyn+1whpGC4Orm/r4Ee2Tv9a/5B7HE+Z+GbcAuAPe0IKZUEu+LJA=="
+      "version": "2.11.2",
+      "metadataUrl": "https://registry.npmjs.org/%40hjmds%2Fdesign-contracts/2.11.2",
+      "tarballUrl": "https://registry.npmjs.org/@hjmds/design-contracts/-/design-contracts-2.11.2.tgz",
+      "integrity": "sha512-tMIXv05p9CsUcx+Bh5W2emzxbkEODgPrzIPVvSt7sUGVcfa5KBWGrq19r/UXu+HjfgGOaY9BXobX69Oc5CFdUw=="
     },
     "@hjmds/react": {
-      "version": "2.11.1",
-      "metadataUrl": "https://registry.npmjs.org/%40hjmds%2Freact/2.11.1",
-      "tarballUrl": "https://registry.npmjs.org/@hjmds/react/-/react-2.11.1.tgz",
-      "integrity": "sha512-dLYe6udQJU+M6kimPO2P5ZfDhGsHKCkXB/Mg20OIUjYQ42BaIs6vxUxN0BJ2Hn2ealVyBmXCUVcAiPJoL65M5Q=="
+      "version": "2.11.2",
+      "metadataUrl": "https://registry.npmjs.org/%40hjmds%2Freact/2.11.2",
+      "tarballUrl": "https://registry.npmjs.org/@hjmds/react/-/react-2.11.2.tgz",
+      "integrity": "sha512-pMRkEiXTjsymwdBVwQtarlYkOBq/AQwiTsHjuCUJUH7uvZJMaSWylc5zUa47kd9tkTTmqRNGEmp4+HXSYoVXXg=="
     },
     "@hjmds/react-native": {
-      "version": "2.11.1",
-      "metadataUrl": "https://registry.npmjs.org/%40hjmds%2Freact-native/2.11.1",
-      "tarballUrl": "https://registry.npmjs.org/@hjmds/react-native/-/react-native-2.11.1.tgz",
-      "integrity": "sha512-eL8yYkKF2ZFZXsOzx7fqdqk0AMLYAhF+ohpR9v99jpyGu+kvnPYxzymVjZnBSyrNSAY5fZw9eRoS/QKDjwkwAQ=="
+      "version": "2.11.2",
+      "metadataUrl": "https://registry.npmjs.org/%40hjmds%2Freact-native/2.11.2",
+      "tarballUrl": "https://registry.npmjs.org/@hjmds/react-native/-/react-native-2.11.2.tgz",
+      "integrity": "sha512-jNePMHEclPZ7wHHNC2UoNEYBBsyVIcnJ/M8ah9nNVPZZUxB7NGXFNUTZ57zyugsKf3tHwJRJLODENxOMT7Mxkw=="
     }
   },
   "source": {
     "repository": "https://github.com/jim1286/hjm-design-system.git",
-    "tag": "v2.11.1",
-    "commit": "b000dee06ed5d3a1b7881907963415119d8180ac",
+    "tag": "v2.11.2",
+    "commit": "6d47d46a0895a174531d7c5e990d135f3329ca42",
     "sourcePath": "packages/design-contracts/dist/catalog.js",
     "contentSha256": "60b14e07bf083fc0c763129ea971909bf117124667c317486e8930bd769c54c4"
   },
   "catalog": {
     "snapshotSource": "docs/profiles/hjm-catalog.snapshot.json",
     "generatedPath": "docs/hjm-catalog.snapshot.json",
-    "sha256": "bb2a2328766fd757db1ab233ecb8b1ec21d981f7aea8be0bf956384285027a1a"
+    "sha256": "d840302b0676f2238895faa49005c9dac808795826ef1116200691df5fdc4a4c"
   },
   "consumerPolicy": {
     "version": "2.0.0",

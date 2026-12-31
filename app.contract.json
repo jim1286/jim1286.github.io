@@ -82,21 +82,21 @@
     "rationale": null,
     "contracts": {
       "package": "@hjmds/design-contracts",
-      "version": "2.11.1"
+      "version": "2.11.2"
     },
     "renderers": [
       {
         "kind": "web",
         "package": "@hjmds/react",
-        "version": "2.11.1"
+        "version": "2.11.2"
       }
     ],
     "versionPolicy": "exact-and-aligned",
     "adoptionPolicy": "stable-default",
     "catalog": {
-      "train": "2.11.1",
+      "train": "2.11.2",
       "snapshotPath": "docs/hjm-catalog.snapshot.json",
-      "sha256": "bb2a2328766fd757db1ab233ecb8b1ec21d981f7aea8be0bf956384285027a1a"
+      "sha256": "d840302b0676f2238895faa49005c9dac808795826ef1116200691df5fdc4a4c"
     },
     "companionPolicy": {
       "id": "hjm-consumer-policy",
