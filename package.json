@@ -33,8 +33,8 @@
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.4",
-    "@hjmds/design-contracts": "2.12.0",
-    "@hjmds/react": "2.12.0",
+    "@hjmds/design-contracts": "2.12.1",
+    "@hjmds/react": "2.12.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
