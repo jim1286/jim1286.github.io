@@ -12,11 +12,11 @@ importers:
         specifier: ^6.3.4
         version: 6.3.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@hjmds/design-contracts':
-        specifier: 2.13.0
-        version: 2.13.0
+        specifier: 2.13.1
+        version: 2.13.1
       '@hjmds/react':
-        specifier: 2.13.0
-        version: 2.13.0(@hjmds/design-contracts@2.13.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 2.13.1
+        version: 2.13.1(@hjmds/design-contracts@2.13.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -221,12 +221,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@hjmds/design-contracts@2.13.0':
-    resolution: {integrity: sha512-MhEm7S8PT3Zu9TCowzdkmW421qBLL4Rk9TxRLBR2hGy5KDYSFZieYqIy2rhxgJ56j72S8e4yaedVugM0pJPhAA==}
+  '@hjmds/design-contracts@2.13.1':
+    resolution: {integrity: sha512-p04XCqn7+ix3U43uasHYx46u7yda6g2FnpVIBDGvQ8QIPEslbRAT9uZm03VLgDscvcDrOgMueCvk0RPKyI89uQ==}
     engines: {node: '>=20'}
 
-  '@hjmds/react@2.13.0':
-    resolution: {integrity: sha512-EV+r6xUJO6GUOSwDyU2pU9x8P9jkkRbXIpVPI2B6ODMmdPTSUm1o7NOwMB2GwSe9FJHSGX6iTjDhIu736bzImg==}
+  '@hjmds/react@2.13.1':
+    resolution: {integrity: sha512-DlJK6cLduCIHEg25PExciRmEfMkSKAXCKc5/UTFCzZzPactISlZ1mFqSQ8F/dKOnNZFVL9XCkml9kc/Z6Z4fTw==}
     peerDependencies:
       '@blobatar/react': 2.7.0
       '@dnd-kit/dom': ~0.5.0
@@ -1027,11 +1027,11 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hjmds/design-contracts@2.13.0': {}
+  '@hjmds/design-contracts@2.13.1': {}
 
-  '@hjmds/react@2.13.0(@hjmds/design-contracts@2.13.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@hjmds/react@2.13.1(@hjmds/design-contracts@2.13.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@hjmds/design-contracts': 2.13.0
+      '@hjmds/design-contracts': 2.13.1
       lucide: 1.96.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)

@@ -1,10 +1,10 @@
 {
-  "$id": "hjm.catalog-snapshot/2.13.0",
-  "designSystemVersion": "2.13.0",
+  "$id": "hjm.catalog-snapshot/2.13.1",
+  "designSystemVersion": "2.13.1",
   "source": {
     "repository": "https://github.com/jim1286/hjm-design-system.git",
-    "tag": "v2.13.0",
-    "commit": "f1ca2fe8fd00dd3cbd2fcd79ddf0285e09021788",
+    "tag": "v2.13.1",
+    "commit": "225d3d3edd8e3a1eee3f4ee0bd2b60884b802324",
     "sourcePath": "packages/design-contracts/dist/catalog.js",
     "contentSha256": "60b14e07bf083fc0c763129ea971909bf117124667c317486e8930bd769c54c4"
   },
